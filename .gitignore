@@ -1,0 +1,4 @@
+# runtime artifacts if someone runs the skill inside this repo
+.env
+session.json
+.DS_Store
