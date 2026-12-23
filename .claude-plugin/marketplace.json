@@ -1,0 +1,21 @@
+{
+  "name": "api-for-social-media-skills",
+  "description": "The API for Social Media agent skill: publish to social networks and read public social data from any agent.",
+  "owner": {
+    "name": "API for Social Media",
+    "email": "hello@juicer.io"
+  },
+  "plugins": [
+    {
+      "name": "api-for-social-media",
+      "displayName": "API for Social Media",
+      "source": "./",
+      "description": "Publish and schedule posts on 13 social networks and look up public social posts and profiles on 14 platforms, from any AI agent. One MCP server covers channels, posts, post analytics, the Social Media Data API and webhooks.",
+      "category": "marketing",
+      "homepage": "https://apiforsocialmedia.com",
+      "skills": [
+        "./skills/api-for-social-media"
+      ]
+    }
+  ]
+}
