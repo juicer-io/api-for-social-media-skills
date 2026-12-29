@@ -1,0 +1,29 @@
+{
+  "name": "api-for-social-media",
+  "version": "1.0.0",
+  "description": "Publish and schedule posts on 13 social networks and look up public social posts and profiles on 14 platforms, from any AI agent. One MCP server covers channels, posts, post analytics, the Social Media Data API and webhooks.",
+  "author": {
+    "name": "API for Social Media",
+    "email": "hello@juicer.io",
+    "url": "https://apiforsocialmedia.com"
+  },
+  "homepage": "https://apiforsocialmedia.com",
+  "repository": "https://github.com/juicer-io/api-for-social-media-skills",
+  "license": "MIT",
+  "keywords": [
+    "api-for-social-media",
+    "social-media",
+    "social-media-api",
+    "publishing",
+    "scheduling",
+    "social-data",
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "mcp",
+    "marketing"
+  ],
+  "skills": [
+    "./skills/api-for-social-media"
+  ]
+}

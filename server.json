@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.juicer-io/api-for-social-media",
+  "title": "API for Social Media",
+  "description": "Publish and schedule posts on 13 social networks and look up public social posts and profiles.",
+  "version": "0.2.0",
+  "websiteUrl": "https://docs.apiforsocialmedia.com/mcp-server",
+  "repository": {
+    "url": "https://github.com/juicer-io/api-for-social-media-skills",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/juicer-io/api-for-social-media-skills/main/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.apiforsocialmedia.com/mcp"
+    }
+  ]
+}
