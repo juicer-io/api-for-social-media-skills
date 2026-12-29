@@ -121,7 +121,7 @@ https://apiforsocialmedia.com/terms.
 | `skills/api-for-social-media/` | The skill, one `SKILL.md` |
 | `.mcp.json` | The remote MCP server, for agents that read it from the repo |
 | `server.json` | The entry for the official MCP Registry, published by `.github/workflows/publish-mcp-registry.yml` when it changes on `main` |
-| `hermes/` | Reserved for a Hermes plugin, empty for now |
+| `hermes/` | Hermes Agent plugin: `plugin.json`, `mcp.json`, the skill and a README with the sign-in steps |
 
 ## License
 
